@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: hsl(0, 0%, 95%);
+}
+
+.container {
+    display: flex;  
+    flex-direction: row;   
+    max-width: 1000px;
+    border-radius: 8px;
+    overflow: hidden;
+} 
+
+.sedans,.suvs,.luxury {
+    width: 300px;
+    height: 400px;
+}
+
+.card {
+    flex: 1 1 300px;
+    padding: 2rem;
+    color: hsla(0, 0%, 100%, 0.75);
+    text-align: left;
+}
+
+.card img {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.card h2 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+.card p {
+    margin-bottom: 2rem;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.class button {
+    background: hsl(0, 0%, 95%);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.class button:hover {
+    background: hsl(0, 0%, 95%);
+}
+
+/* Different card colors */
+.sedans {
+    background: hsl(31, 77%, 52%);
+}
+
+.suvs {
+    background: hsl(184, 100%, 22%);
+}
+
+.luxury {
+    background: hsl(179, 100%, 13%);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .card {
+        text-align: center;
+    }
+    .card img {
+        margin: 0 auto 1rem auto;
+    }
+}
